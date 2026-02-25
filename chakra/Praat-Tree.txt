@@ -1,0 +1,47 @@
+Speech (Root Level)
+│
+├── Acoustic Signal (Waveform)                                                                      DONE ∈ Resonance
+│   ├── Time-domain representation
+│   ├── Amplitude variations
+│   └── Sound pressure levels
+│
+├── Spectral & Acoustic Features
+│   ├── Spectrogram (Time × Frequency × Amplitude)                                                 DONE ∈ Spectogram
+│   ├── Pitch (Fundamental Frequency - F0)                                                         DONE ∈ Pitch 
+│   ├── Formants (F1, F2, F3… Vocal Tract Resonances)                                              DONE ∈ Formants 
+│   ├── Intensity (Loudness)                                                                       DONE ∈ Intensity
+│   ├── Harmonics-to-Noise Ratio (HNR)                                                             DONE ∈ HNR     
+│   ├── Jitter (Frequency Variability)                                                             DONE ∈ Jitter
+│   ├── Shimmer (Amplitude Variability)                                                            DONE ∈ Shimmer
+│   └── Voice Onset Time (VOT)                                                                     DONE ∈ VOT
+│
+├── Phonetic Segments (Phones, Phonemes)                                                           DONE ∈ Phonemes
+│   ├── Consonants (/p/, /t/, /k/, etc.)                                                           DONE ∈ Consonants
+│   ├── Vowels (/a/, /e/, /i/, etc.)                                                               DONE ∈ Vowels     
+│   ├── Diphthongs (/aɪ/, /oʊ/)                                                                    DONE ∈ Diphthongs 
+│   ├── Voiced vs. Voiceless (/b/ vs. /p/)
+│   └── Nasal, Fricative, Plosive, etc.
+│
+├── Syllabic Structure                                                                             DONE ∈ Syllabic
+│   ├── Onset (Beginning of Syllable)                                                              DONE ∈ Onset 
+│   ├── Nucleus (Vowel)                                                                            DONE ∈ Nucleus 
+│   ├── Coda (End of Syllable)                                                                     DONE ∈ Coda 
+│   ├── Open Syllables (no Coda, e.g., "pa")
+│   └── Closed Syllables (with Coda, e.g., "pat")
+│
+├── Prosodic Features (Suprasegmentals)                                                            DONE ∈ Prosodic
+│   ├── Intonation (Rising, Falling, Neutral)                                                      DONE ∈ Intonation
+│   ├── Stress (Primary, Secondary)                                                                DONE ∈ Stress
+│   ├── Rhythm (Speech Timing)                                                                     DONE ∈ Rhythm
+│   ├── Tempo (Speech Rate)                                                                        DONE ∈ Tempo 
+│   └── Pauses & Breaks (Speech Segmentation)                                                      DONE ∈ Segmentation
+│
+└── Higher-Level Linguistic Structures
+    ├── Words (Lexical Segmentation)
+    ├── Phrases (Syntactic Groups)
+    ├── Sentences (Linguistic Meaning)
+    ├── Discourse Units (Connected Speech)
+    ├── Phonotactics (Language-Specific Constraints)
+    ├── Morphophonology (Sound Alternations in Words)
+    └── Dialect & Speaker Variation (Sociophonetics)
+

@@ -1,0 +1,33 @@
+P0.
+    - [X] Making Chakra datastruc with metadata.
+        - [X] Link phon -> words ∈ constituents.
+    - [X] Making Chakra datastruc with DRS-data.
+P1.
+    - [X] Make all this automatic for file detection.
+        - [X] Python    🐍.
+        - [X] Julia     🔴🟣🟢.
+    - [X] Get Pitch out of Praat programmaticallly.
+    - [X] Give all Resonances.
+    - [X] Give Fundamentals.
+        - [X] Fix Pearson.
+        - [X] Test @ More examples.
+        - [X] Plot Resonces.
+        - [X] Plot fundamentaleness based on abs(power_sum).
+        - [X] Hertz -> semi-tone 1/8 tone +- cents(100 cents = semi-tone) 5-20 cents.
+        - [X] Check if the output of `add_resonances` is real/ with very small Imaginary part.  = 0im.
+        - [X] = power in samples/t?
+        - [X]  Chck Ɐ units.
+    - [X] Give Harmonics.
+    - [X] Give Formands.
+    - [X] Give Resonances of freq.
+    - [X] Give Resonance in Phoneme.
+    - [X] Give Phoneme in Word.
+    - [X] Give Word in Sentence.
+    - [X] Give Words with Phoneme.
+    - [X] Give Sentence with Words.
+P2.
+    - [ ] Clustering of DRS-data.
+    - [ ] See that clustering techn is similar with how brain does things.
+TOASK:
+    - [X] What is slice-size in DRS? time_step/N?
+    - [X] Constantly guessing to high.
